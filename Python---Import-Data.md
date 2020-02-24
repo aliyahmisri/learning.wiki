@@ -5,8 +5,11 @@
 
 ### Import CSV
 Reference: https://www.shanelynn.ie/python-pandas-read_csv-load-data-from-csv-files/
+http://realpython.com/python-csv/
+https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_excel.html
+Data from: https://www.kaggle.com/jessemostipak/hotel-booking-demand
 
---- Sample Code----
+--- Sample Code from Reference----
 ***
 `# Load the Pandas libraries with alias 'pd' `
 
@@ -24,3 +27,12 @@ Reference: https://www.shanelynn.ie/python-pandas-read_csv-load-data-from-csv-fi
 `data.head()`
 ***
 
+-- Own code using Hotel Booking sample data from Kaggle --
+
+`df = pd.read_csv('C:/Users/aliyah.misri/Downloads/hotel_bookings.csv', sep=',', quotechar='"', encodings='utf8')`
+
+to define file path , separator, quotecharacter which by default is ", and encodings
+
+
+Further learnings :
+1. On the format of read_csv
